@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+:root {
+    --glass: rgba(255, 255, 255, 0.9);
+    --glass-border: rgba(0, 0, 0, 0.05);
+}
+
+* { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+
+html, body { height: 100%; }
+
+body {
+    position: relative;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: linear-gradient(120deg, #ff9a9e, #fad0c4, #a1c4fd, #c2e9fb);
+    background-size: 300% 300%;
+    animation: waveGradient 18s ease infinite;
+    color: #1e1f29;
+}
+
+@keyframes waveGradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.glass {
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 12px 30px rgba(68, 77, 204, 0.08);
+}
+
+.glass-subtle {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 8px 24px rgba(80, 90, 220, 0.06);
+}
+
+.placeholder-card {
+    border-style: dashed !important;
+}
+
+.form-control, .form-select {
+    background: #f6f7fb;
+    border-color: #d8ddff;
+    color: #1e1f29;
+}
+
+.form-control:focus, .form-select:focus {
+    box-shadow: 0 0 0 0.2rem rgba(111, 76, 255, 0.2);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #6f4cff, #a36bff);
+    border: none;
+    box-shadow: 0 10px 20px rgba(111, 76, 255, 0.25);
+}
+
+.btn-outline-primary {
+    border-color: #7b5bff;
+    color: #5a3ff7;
+}
+
+.btn-outline-primary:hover {
+    background: linear-gradient(135deg, #7b5bff, #b88cff);
+    color: #fff;
+}
+
+.btn-outline-secondary {
+    border-color: #c9d0ff;
+    color: #5f6b9c;
+}
+
+.btn-outline-secondary:hover {
+    background: #e9edff;
+    color: #3d4770;
+}
+
+.caption-card:hover {
+    transform: translateY(-1px);
+    transition: all 0.2s ease;
+}
+
+.caption-text { color: #1e1f29; }
+
+.navbar {
+    border-bottom: 1px solid rgba(255,255,255,0.5);
+    background: rgba(255, 255, 255, 0.9) !important;
+    backdrop-filter: blur(12px);
+}
+
+.text-light { color: inherit !important; }
+
+.brand-title {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, rgba(111, 76, 255, 0.16), rgba(255, 255, 255, 0.8));
+    color: #4a2fff !important;
+    box-shadow: 0 10px 20px rgba(74, 47, 255, 0.12);
+}
+
+.brand-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #ff8fb1, #7b5bff);
+    box-shadow: 0 0 12px rgba(123, 91, 255, 0.65);
+}
+

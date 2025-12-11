@@ -1,0 +1,42 @@
+Automatic Caption Generator - Manual
+
+Prerequisites
+Install XAMPP with Apache and PHP. SQLite is already included.
+
+Setup
+1. letakkan proyek folder ke C:\xampp\htdocs\Automatic-Caption-Generator
+2. Start Apache dari XAMPP Control Panel
+3. Buka http://localhost/Automatic-Caption-Generator/ in your browser
+4. Database akan secara otomatis diisi saat pemuatan pertama.
+
+Menggunakan Aplikasi
+1. Pilih Vibe Foto
+   Pilihan: Chill, Energetic, Aesthetic, Professional, Playful, Moody, Travel, Luxury
+2. Isi Tema atau Keyword misalnya sunset di pantai
+3. Pilih Platform: Instagram, TikTok, Twitter, LinkedIn
+4. Jumlah opsi caption: pilih 3 sampai 6
+5. Call to Action: aktifkan jika ingin CTA sesuai platform
+6. Mix template lintas vibe: aktifkan untuk variasi lebih bebas
+7. Tekan Generate Caption
+8. Hasil: akan muncul beberapa opsi caption dan rekomendasi hashtag
+
+Fitur hasil caption
+Copy setiap caption: tombol Copy di kanan kartu
+Copy semua caption: gabungan semua opsi
+Copy caption plus hashtag: caption dan daftar hashtag digabung
+Copy hashtag: hanya hashtag rekomendasi
+Download txt: unduh semua caption dan hashtag ke file lokal
+Reshuffle: generate ulang dengan parameter yang sama
+
+Preset cepat
+Tombol preset di bawah form akan mengisi otomatis vibe, keyword, dan platform. Setelah diklik, tekan Generate Caption untuk melihat hasil.
+
+Hashtag
+Hashtag dibangun dari keyword dan vibe yang dipilih. Bisa di copy terpisah atau bersama caption.
+
+Reset data
+Jika ingin me-reset database seed, hapus file data/captions.db lalu refresh halaman. Database akan terbentuk kembali otomatis.
+
+Catatan keamanan
+Clipboard harus diizinkan oleh browser agar fungsi copy bekerja. Jika copy gagal, coba klik dulu area halaman atau periksa permission browser.
+
